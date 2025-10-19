@@ -1,0 +1,39 @@
+/* src/App.css */
+
+.App {
+  font-family: 'Inter', system-ui, Arial, sans-serif;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #f6f7fb;
+  min-height: 100vh;
+}
+
+.site-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.store-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #0ea5a4;
+  letter-spacing: 1px;
+}
+
+.catalog-section {
+  margin-top: 1.5rem;
+}
+
+.catalog-section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #333;
+  text-align: center;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}

@@ -1,0 +1,41 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #391eb0; /* ← Cambia este valor por el color que quieras */
+  padding: 0.5rem 2rem;
+  color: white;
+}
+
+.navbar-logo a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.navbar-links li a,
+.navbar-links li button {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar-links li a:hover,
+.navbar-links li button:hover {
+  color: #facc15;
+}
+
+.btn-logout {
+  font-weight: 500;
+}
